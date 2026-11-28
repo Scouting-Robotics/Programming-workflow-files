@@ -6,7 +6,7 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 1. Look at the previous commit messages in this repo. Find an example of a good commit message and a bad one. Quote the messages below, and explain why they are good or bad. 
 
-    *["Added file" is bad because it is too vague. "Increased the clarity of question 4" provides a good amount of information without being too wordy]*
+    *["Added file" is bad because it is too vague. "Increased the clarity of question 4" gives a good amount of information without being too wordy]*
 
 2. Commit your answer
 
@@ -16,8 +16,8 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 4. Checkout main again, then create a new branch from main. Name this branch practice/[last name]
 5. Answer below based on whether you are working in a codespace or on your computer:
-    1. Where are you working on this file? _____
-    2. Is where you are working on this file a clone of the repo? Why or why not?
+    1. Where are you working on this file? My practice/ovelyan branch, straight on my webpage.
+    2. Is where you are working on this file a clone of the repo? Why or why not? This is not a clone. I am working on a fork of the original file, not a clone. A clone is a copy of the repo on my local computer, while a fork is on my account.
 6. Commit your answer to question 4.
 7. pull your practice/[first name] branch into this branch. (use either pull from in vscode or the command line.)
 
