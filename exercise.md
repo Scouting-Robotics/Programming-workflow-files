@@ -16,8 +16,8 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 4. Checkout main again, then create a new branch from main. Name this branch practice/[last name]
 5. Answer below based on whether you are working in a codespace or on your computer:
-    1. Where are you working on this file? _____
-    2. Is where you are working on this file a clone of the repo? Why or why not?
+    1. Where are you working on this file? On my school chromebook. Github Codespace.
+    2. Is where you are working on this file a clone of the repo? Why or why not? No it is not. Earlier, we forked the Workflow Techcrest project instead of cloning it.
 6. Commit your answer to question 4.
 7. pull your practice/[first name] branch into this branch. (use either pull from in vscode or the command line.)
 
@@ -36,7 +36,7 @@ __If you do, run "git config pull.rebase false" to use a merge, and then try aga
 7. After the pull, you should see your answer to question 1 in this document. 
 8. Go to the source control tab and open the graph section. You should see something that looks like this: ![git branch](assets/git_branch.png) 
    This shows the commits made in your practice/<first name> branch, which have now been added to your practice/<last name> branch. Why do you think git adds that history into a branch when merging? 
-    *Your answer*
+    *Merging can be an important change made. It shows all the changes including pushing, pulling, and merging so that other people can see what happens in the history.*
 
 9.  Commit your answer to question 8, then push your branch.
 10. create a pull request from your branch to the main branch of your repo. (when choose the base branch, you will see two entries, one for [Your github name]/Programming-workflow-files, and one for ScoutingRobotics/Programming-workflow files. Make sure to choose your repository)
