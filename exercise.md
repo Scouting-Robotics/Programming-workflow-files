@@ -6,7 +6,7 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 1. Look at the previous commit messages in this repo. Find an example of a good commit message and a bad one. Quote the messages below, and explain why they are good or bad. 
 
-    *[your answer here]*
+    *A good commit message is "Increased clarity of question 4" which is good because it's specific to question 4 and about intent while a bad commit message like "Added file" is bad because it isn't clear about which file*
 
 2. Commit your answer
 
@@ -16,8 +16,8 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 4. Checkout main again, then create a new branch from main. Name this branch practice/[last name]
 5. Answer below based on whether you are working in a codespace or on your computer:
-    1. Where are you working on this file? _____
-    2. Is where you are working on this file a clone of the repo? Why or why not?
+    1. Where are you working on this file? __Chromebook___
+    2. Is where you are working on this file a clone of the repo? Why or why not? No because it's only a branch.
 6. Commit your answer to question 4.
 7. pull your practice/[first name] branch into this branch. (use either pull from in vscode or the command line.)
 
@@ -36,7 +36,7 @@ __If you do, run "git config pull.rebase false" to use a merge, and then try aga
 7. After the pull, you should see your answer to question 1 in this document. 
 8. Go to the source control tab and open the graph section. You should see something that looks like this: ![git branch](assets/git_branch.png) 
    This shows the commits made in your practice/<first name> branch, which have now been added to your practice/<last name> branch. Why do you think git adds that history into a branch when merging? 
-    *Your answer*
+    *So you can see the history of the branch before it was integrated into the main branch*
 
 9.  Commit your answer to question 8, then push your branch.
-10. create a pull request from your branch to the main branch of your repo. (when choose the base branch, you will see two entries, one for [Your github name]/Programming-workflow-files, and one for ScoutingRobotics/Programming-workflow files. Make sure to choose your repository)
+10. create a pull request from your branch to the main branch of your repo. (when choose the base branch, you will see two entries, one for [Your github name]/Programming-workflow-files, and one for ScoutingRobotics/Programming-workflow files. Make sure to choose your repository) 
